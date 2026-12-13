@@ -1,0 +1,2249 @@
+fileFormatVersion: 2
+guid: 70e6634d0712a45048e1766353ffb702
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2985814873077691268
+    second: SecurityBarrier_0
+  - first:
+      213: -3648614461663487871
+    second: SecurityBarrier_1
+  - first:
+      213: 4950783154756228653
+    second: SecurityBarrier_2
+  - first:
+      213: -6400908428708562852
+    second: SecurityBarrier_3
+  - first:
+      213: 4110557117285494872
+    second: SecurityBarrier_4
+  - first:
+      213: -8633267624798697466
+    second: SecurityBarrier_5
+  - first:
+      213: 5404131936017919477
+    second: SecurityBarrier_6
+  - first:
+      213: 4787221771488588104
+    second: SecurityBarrier_7
+  - first:
+      213: 4243936021972654723
+    second: SecurityBarrier_8
+  - first:
+      213: 5852599160335290679
+    second: SecurityBarrier_9
+  - first:
+      213: 9209062638626853797
+    second: SecurityBarrier_10
+  - first:
+      213: 7900913658828436557
+    second: SecurityBarrier_11
+  - first:
+      213: -4927849866799442383
+    second: SecurityBarrier_12
+  - first:
+      213: -7307703608276580600
+    second: SecurityBarrier_13
+  - first:
+      213: -3282823777031998592
+    second: SecurityBarrier_14
+  - first:
+      213: -1923701960650438135
+    second: SecurityBarrier_15
+  - first:
+      213: 2279673208288740446
+    second: SecurityBarrier_16
+  - first:
+      213: 7148227187953259249
+    second: SecurityBarrier_17
+  - first:
+      213: 1193796229881325868
+    second: SecurityBarrier_18
+  - first:
+      213: -6560279933447181763
+    second: SecurityBarrier_19
+  - first:
+      213: 2473450607855292036
+    second: SecurityBarrier_20
+  - first:
+      213: 6598367638302278926
+    second: SecurityBarrier_21
+  - first:
+      213: 4411738017932303488
+    second: SecurityBarrier_22
+  - first:
+      213: 1074520840465573578
+    second: SecurityBarrier_23
+  - first:
+      213: -510251053352879586
+    second: SecurityBarrier_24
+  - first:
+      213: -1265979759381223035
+    second: SecurityBarrier_25
+  - first:
+      213: 6752428810245974774
+    second: SecurityBarrier_26
+  - first:
+      213: -8099615919051774642
+    second: SecurityBarrier_27
+  - first:
+      213: -6000058022265699121
+    second: SecurityBarrier_28
+  - first:
+      213: 5757595521573496099
+    second: SecurityBarrier_29
+  - first:
+      213: -2825024534549037455
+    second: SecurityBarrier_30
+  - first:
+      213: 3128012249590390547
+    second: SecurityBarrier_31
+  - first:
+      213: -6418798517235990083
+    second: SecurityBarrier_32
+  - first:
+      213: -3372174679732333406
+    second: SecurityBarrier_33
+  - first:
+      213: -7862355361046729431
+    second: SecurityBarrier_34
+  - first:
+      213: -697808705511267214
+    second: SecurityBarrier_35
+  - first:
+      213: -2806866687656724225
+    second: SecurityBarrier_36
+  - first:
+      213: -5662980591669341851
+    second: SecurityBarrier_37
+  - first:
+      213: 1889638394190093746
+    second: SecurityBarrier_38
+  - first:
+      213: -8978955936796451515
+    second: SecurityBarrier_39
+  - first:
+      213: -2386929435603767229
+    second: SecurityBarrier_40
+  - first:
+      213: -2503884982141486273
+    second: SecurityBarrier_41
+  - first:
+      213: -2268116510787457845
+    second: SecurityBarrier_42
+  - first:
+      213: 8418628557815053097
+    second: SecurityBarrier_43
+  - first:
+      213: 7564662803491579573
+    second: SecurityBarrier_44
+  - first:
+      213: 679725295416593597
+    second: SecurityBarrier_45
+  - first:
+      213: -2835247532887578892
+    second: SecurityBarrier_46
+  - first:
+      213: 1399999688760110118
+    second: SecurityBarrier_47
+  - first:
+      213: -7667678679541579758
+    second: SecurityBarrier_48
+  - first:
+      213: 3379573450255442816
+    second: SecurityBarrier_49
+  - first:
+      213: -4421447048246716389
+    second: SecurityBarrier_50
+  - first:
+      213: 2091476726314729751
+    second: SecurityBarrier_51
+  - first:
+      213: -5378517929661560536
+    second: SecurityBarrier_52
+  - first:
+      213: -7894344050158910230
+    second: SecurityBarrier_53
+  - first:
+      213: 6208541020833220761
+    second: SecurityBarrier_54
+  - first:
+      213: 5549883376703801664
+    second: SecurityBarrier_55
+  - first:
+      213: -5807414320145015165
+    second: SecurityBarrier_56
+  - first:
+      213: -4830917826504810795
+    second: SecurityBarrier_57
+  - first:
+      213: -5925997777408384821
+    second: SecurityBarrier_58
+  - first:
+      213: 7946035737760675162
+    second: SecurityBarrier_59
+  - first:
+      213: -7532143445864236695
+    second: SecurityBarrier_60
+  - first:
+      213: -4759943093299725683
+    second: SecurityBarrier_61
+  - first:
+      213: -5215139753451219455
+    second: SecurityBarrier_62
+  - first:
+      213: 2940429451173378109
+    second: SecurityBarrier_63
+  - first:
+      213: 2133180703049152045
+    second: SecurityBarrier_64
+  - first:
+      213: 6872960864875197043
+    second: SecurityBarrier_65
+  - first:
+      213: 1358668336131999106
+    second: SecurityBarrier_66
+  - first:
+      213: -3708977354789852494
+    second: SecurityBarrier_67
+  - first:
+      213: 5582946844181772712
+    second: SecurityBarrier_68
+  - first:
+      213: 4736903494199442542
+    second: SecurityBarrier_69
+  - first:
+      213: -3648451506889971705
+    second: SecurityBarrier_70
+  - first:
+      213: 1520823490334858869
+    second: SecurityBarrier_71
+  - first:
+      213: -5416847666197822589
+    second: SecurityBarrier_72
+  - first:
+      213: -5372185329085058666
+    second: SecurityBarrier_73
+  - first:
+      213: -2117780005858765067
+    second: SecurityBarrier_74
+  - first:
+      213: -2952911685823466183
+    second: SecurityBarrier_75
+  - first:
+      213: -7967307015954968363
+    second: SecurityBarrier_76
+  - first:
+      213: 3516533999273160018
+    second: SecurityBarrier_77
+  - first:
+      213: -8169217519705980825
+    second: SecurityBarrier_78
+  - first:
+      213: 2759241844912478565
+    second: SecurityBarrier_79
+  - first:
+      213: -3236736825177092852
+    second: SecurityBarrier_80
+  - first:
+      213: -8101021378863387656
+    second: SecurityBarrier_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SecurityBarrier_0
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1694
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483bfdabecebf6920800000000000000
+      internalID: 2985814873077691268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_1
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 1678
+        width: 33
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188d1327a748d5dc0800000000000000
+      internalID: -3648614461663487871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1692
+        width: 58
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d269b338c07b4b440800000000000000
+      internalID: 4950783154756228653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_3
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1636
+        width: 72
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58b50392b76b27a0800000000000000
+      internalID: -6400908428708562852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1650
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85071c46be1ab0930800000000000000
+      internalID: 4110557117285494872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_5
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1673
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6084ef416d8703880800000000000000
+      internalID: -8633267624798697466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_6
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1662
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd21bd0d555ffa40800000000000000
+      internalID: 5404131936017919477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_7
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1639
+        width: 80
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841f79e56d0af6240800000000000000
+      internalID: 4787221771488588104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_8
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1674
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a1a2f935d75ea30800000000000000
+      internalID: 4243936021972654723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_9
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1686
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731d88c8deb983150800000000000000
+      internalID: 5852599160335290679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_10
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1678
+        width: 92
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3dca99da92dcf70800000000000000
+      internalID: 9209062638626853797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_11
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1666
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d443083ac1fa5ad60800000000000000
+      internalID: 7900913658828436557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_12
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1648
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13696fea7a2cc9bb0800000000000000
+      internalID: -4927849866799442383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 876
+        height: 1637
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80785d04942d59a90800000000000000
+      internalID: -7307703608276580600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_14
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1529
+        width: 74
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0833dcdfa211172d0800000000000000
+      internalID: -3282823777031998592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_15
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1581
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a45bd4243ad45e0800000000000000
+      internalID: -1923701960650438135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_16
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1547
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54860864b603af10800000000000000
+      internalID: 2279673208288740446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1477
+        width: 68
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f25eb721ca933360800000000000000
+      internalID: 7148227187953259249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1515
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29e6489857319010800000000000000
+      internalID: 1193796229881325868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_19
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1432
+        width: 58
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ae1cb882435f4a0800000000000000
+      internalID: -6560279933447181763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1454
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e40b21936735220800000000000000
+      internalID: 2473450607855292036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_21
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1437
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05c07a486c129b50800000000000000
+      internalID: 6598367638302278926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_22
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1414
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cd0f85a54a93d30800000000000000
+      internalID: 4411738017932303488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_23
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1418
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac664b7e20779ee00800000000000000
+      internalID: 1074520840465573578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_24
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1385
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1af1a2de593be8f0800000000000000
+      internalID: -510251053352879586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_25
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1418
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5896f35cd165e6ee0800000000000000
+      internalID: -1265979759381223035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1337
+        width: 35
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa23dd1a3275bd50800000000000000
+      internalID: 6752428810245974774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_27
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1386
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45e1d73c32689f80800000000000000
+      internalID: -8099615919051774642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_28
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1377
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4ce17b4038bbca0800000000000000
+      internalID: -6000058022265699121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_29
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1402
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325a4cf2f9617ef40800000000000000
+      internalID: 5757595521573496099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_30
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1380
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ef078472f7bc8d0800000000000000
+      internalID: -2825024534549037455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_31
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1360
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fd7ed619ee86b20800000000000000
+      internalID: 3128012249590390547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_32
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1321
+        width: 68
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1485fb1c8dbe6a0800000000000000
+      internalID: -6418798517235990083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_33
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1356
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4dcfdcef0a331d0800000000000000
+      internalID: -3372174679732333406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_34
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1313
+        width: 40
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92debe6a47d43e290800000000000000
+      internalID: -7862355361046729431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_35
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1297
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27463d2fda2e056f0800000000000000
+      internalID: -697808705511267214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_36
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1289
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8f7567e910c09d0800000000000000
+      internalID: -2806866687656724225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_37
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1233
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5611e97d72d0961b0800000000000000
+      internalID: -5662980591669341851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_38
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1295
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdd3a79b18593a10800000000000000
+      internalID: 1889638394190093746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_39
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1279
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ddc55e527546380800000000000000
+      internalID: -8978955936796451515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_40
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1281
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340f9e6235cefded0800000000000000
+      internalID: -2386929435603767229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_41
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1247
+        width: 54
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b7509ffd9604dd0800000000000000
+      internalID: -2503884982141486273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_42
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1220
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcca059ec080680e0800000000000000
+      internalID: -2268116510787457845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_43
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1200
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b768cc11af4d470800000000000000
+      internalID: 8418628557815053097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_44
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 378
+        width: 52
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6e9bf8db41bf860800000000000000
+      internalID: 7564662803491579573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_45
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 426
+        width: 56
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc472a0e8ede6900800000000000000
+      internalID: 679725295416593597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_46
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 459
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6eeeff36d27a8d0800000000000000
+      internalID: -2835247532887578892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_47
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 374
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c2436ac4ccd6310800000000000000
+      internalID: 1399999688760110118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_48
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 289
+        width: 90
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2108616bddee69590800000000000000
+      internalID: -7667678679541579758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_49
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 360
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08321d2b528a6ee20800000000000000
+      internalID: 3379573450255442816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_50
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 334
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b181e00e55dd3a2c0800000000000000
+      internalID: -4421447048246716389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_51
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 287
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7118cff500b660d10800000000000000
+      internalID: 2091476726314729751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_52
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 281
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8290478807aab55b0800000000000000
+      internalID: -5378517929661560536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_53
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 281
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae44f8399e7a17290800000000000000
+      internalID: -7894344050158910230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_54
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 259
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99884380a2b292650800000000000000
+      internalID: 6208541020833220761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_55
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 264
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049864dc685250d40800000000000000
+      internalID: 5549883376703801664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_56
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 273
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e5d30e17be76fa0800000000000000
+      internalID: -5807414320145015165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_57
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 275
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de141405d125fcb0800000000000000
+      internalID: -4830917826504810795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_58
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 213
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0a1d13b60a2cda0800000000000000
+      internalID: -5925997777408384821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_59
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 215
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55b8c1576df54e60800000000000000
+      internalID: 7946035737760675162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_60
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 191
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969b9f76173787790800000000000000
+      internalID: -7532143445864236695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_61
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 160
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8abbc4d9f841fdb0800000000000000
+      internalID: -4759943093299725683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_62
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 184
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1069585760a10a7b0800000000000000
+      internalID: -5215139753451219455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_63
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 166
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38394cb1018ec820800000000000000
+      internalID: 2940429451173378109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_64
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 134
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2676fe1c849a9d10800000000000000
+      internalID: 2133180703049152045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_65
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 61
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3723c0afd79a16f50800000000000000
+      internalID: 6872960864875197043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_66
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 45
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28508b637a5fad210800000000000000
+      internalID: 1358668336131999106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_67
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 35
+        width: 68
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba68cf2fb0178cc0800000000000000
+      internalID: -3708977354789852494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_68
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 54
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9b757339c9a7d40800000000000000
+      internalID: 5582946844181772712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_69
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 62
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c701b71acdcb140800000000000000
+      internalID: 4736903494199442542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_70
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 55
+        width: 85
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708a59f4fa81e5dc0800000000000000
+      internalID: -3648451506889971705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_71
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 29
+        width: 92
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e9a7328ec0b1510800000000000000
+      internalID: 1520823490334858869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_72
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 65
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38300ed4fbd73d4b0800000000000000
+      internalID: -5416847666197822589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_73
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 47
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691f15008e92275b0800000000000000
+      internalID: -5372185329085058666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_74
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 50
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f61d5e1e422c92e0800000000000000
+      internalID: -2117780005858765067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_75
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 61
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935746987762507d0800000000000000
+      internalID: -2952911685823466183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_76
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0d6894b707e6190800000000000000
+      internalID: -7967307015954968363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_77
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 18
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25da24b7a0d3dc030800000000000000
+      internalID: 3516533999273160018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_78
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 15
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760070db2fb11ae80800000000000000
+      internalID: -8169217519705980825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_79
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 12
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569d66fb6dbca4620800000000000000
+      internalID: 2759241844912478565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_80
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 27
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dc4e7a10dc413d0800000000000000
+      internalID: -3236736825177092852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SecurityBarrier_81
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 12
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fba00b1af3639f80800000000000000
+      internalID: -8101021378863387656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SecurityBarrier_0: 2985814873077691268
+      SecurityBarrier_1: -3648614461663487871
+      SecurityBarrier_10: 9209062638626853797
+      SecurityBarrier_11: 7900913658828436557
+      SecurityBarrier_12: -4927849866799442383
+      SecurityBarrier_13: -7307703608276580600
+      SecurityBarrier_14: -3282823777031998592
+      SecurityBarrier_15: -1923701960650438135
+      SecurityBarrier_16: 2279673208288740446
+      SecurityBarrier_17: 7148227187953259249
+      SecurityBarrier_18: 1193796229881325868
+      SecurityBarrier_19: -6560279933447181763
+      SecurityBarrier_2: 4950783154756228653
+      SecurityBarrier_20: 2473450607855292036
+      SecurityBarrier_21: 6598367638302278926
+      SecurityBarrier_22: 4411738017932303488
+      SecurityBarrier_23: 1074520840465573578
+      SecurityBarrier_24: -510251053352879586
+      SecurityBarrier_25: -1265979759381223035
+      SecurityBarrier_26: 6752428810245974774
+      SecurityBarrier_27: -8099615919051774642
+      SecurityBarrier_28: -6000058022265699121
+      SecurityBarrier_29: 5757595521573496099
+      SecurityBarrier_3: -6400908428708562852
+      SecurityBarrier_30: -2825024534549037455
+      SecurityBarrier_31: 3128012249590390547
+      SecurityBarrier_32: -6418798517235990083
+      SecurityBarrier_33: -3372174679732333406
+      SecurityBarrier_34: -7862355361046729431
+      SecurityBarrier_35: -697808705511267214
+      SecurityBarrier_36: -2806866687656724225
+      SecurityBarrier_37: -5662980591669341851
+      SecurityBarrier_38: 1889638394190093746
+      SecurityBarrier_39: -8978955936796451515
+      SecurityBarrier_4: 4110557117285494872
+      SecurityBarrier_40: -2386929435603767229
+      SecurityBarrier_41: -2503884982141486273
+      SecurityBarrier_42: -2268116510787457845
+      SecurityBarrier_43: 8418628557815053097
+      SecurityBarrier_44: 7564662803491579573
+      SecurityBarrier_45: 679725295416593597
+      SecurityBarrier_46: -2835247532887578892
+      SecurityBarrier_47: 1399999688760110118
+      SecurityBarrier_48: -7667678679541579758
+      SecurityBarrier_49: 3379573450255442816
+      SecurityBarrier_5: -8633267624798697466
+      SecurityBarrier_50: -4421447048246716389
+      SecurityBarrier_51: 2091476726314729751
+      SecurityBarrier_52: -5378517929661560536
+      SecurityBarrier_53: -7894344050158910230
+      SecurityBarrier_54: 6208541020833220761
+      SecurityBarrier_55: 5549883376703801664
+      SecurityBarrier_56: -5807414320145015165
+      SecurityBarrier_57: -4830917826504810795
+      SecurityBarrier_58: -5925997777408384821
+      SecurityBarrier_59: 7946035737760675162
+      SecurityBarrier_6: 5404131936017919477
+      SecurityBarrier_60: -7532143445864236695
+      SecurityBarrier_61: -4759943093299725683
+      SecurityBarrier_62: -5215139753451219455
+      SecurityBarrier_63: 2940429451173378109
+      SecurityBarrier_64: 2133180703049152045
+      SecurityBarrier_65: 6872960864875197043
+      SecurityBarrier_66: 1358668336131999106
+      SecurityBarrier_67: -3708977354789852494
+      SecurityBarrier_68: 5582946844181772712
+      SecurityBarrier_69: 4736903494199442542
+      SecurityBarrier_7: 4787221771488588104
+      SecurityBarrier_70: -3648451506889971705
+      SecurityBarrier_71: 1520823490334858869
+      SecurityBarrier_72: -5416847666197822589
+      SecurityBarrier_73: -5372185329085058666
+      SecurityBarrier_74: -2117780005858765067
+      SecurityBarrier_75: -2952911685823466183
+      SecurityBarrier_76: -7967307015954968363
+      SecurityBarrier_77: 3516533999273160018
+      SecurityBarrier_78: -8169217519705980825
+      SecurityBarrier_79: 2759241844912478565
+      SecurityBarrier_8: 4243936021972654723
+      SecurityBarrier_80: -3236736825177092852
+      SecurityBarrier_81: -8101021378863387656
+      SecurityBarrier_9: 5852599160335290679
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

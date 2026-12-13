@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 11cbc8408fd1a4e9e84797c9ba1b58f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 347279727610258163
+    second: Retro Sci-Fi Confirm Panel Sprite_0
+  - first:
+      213: -3981196285527190861
+    second: Retro Sci-Fi Confirm Panel Sprite_1
+  - first:
+      213: -2349995450016203255
+    second: Retro Sci-Fi Confirm Panel Sprite_2
+  - first:
+      213: 1427664834703890153
+    second: Retro Sci-Fi Confirm Panel Sprite_3
+  - first:
+      213: -3554951038082544762
+    second: Retro Sci-Fi Confirm Panel Sprite_4
+  - first:
+      213: -3867399639943926742
+    second: Retro Sci-Fi Confirm Panel Sprite_5
+  - first:
+      213: 4754526055309458476
+    second: Retro Sci-Fi Confirm Panel Sprite_6
+  - first:
+      213: -8034687231127873761
+    second: Retro Sci-Fi Confirm Panel Sprite_7
+  - first:
+      213: 3890688488898465222
+    second: Retro Sci-Fi Confirm Panel Sprite_8
+  - first:
+      213: 6999906831080110205
+    second: Retro Sci-Fi Confirm Panel Sprite_9
+  - first:
+      213: 839467258862338428
+    second: Retro Sci-Fi Confirm Panel Sprite_10
+  - first:
+      213: -8942237059691863227
+    second: Retro Sci-Fi Confirm Panel Sprite_11
+  - first:
+      213: 1995898573707237111
+    second: Retro Sci-Fi Confirm Panel Sprite_12
+  - first:
+      213: 561280355995466583
+    second: Retro Sci-Fi Confirm Panel Sprite_13
+  - first:
+      213: -5258253199200630084
+    second: Retro Sci-Fi Confirm Panel Sprite_14
+  - first:
+      213: 8697579091796591395
+    second: Retro Sci-Fi Confirm Panel Sprite_15
+  - first:
+      213: 1504850434983375506
+    second: Retro Sci-Fi Confirm Panel Sprite_16
+  - first:
+      213: -396137534008472515
+    second: Retro Sci-Fi Confirm Panel Sprite_17
+  - first:
+      213: -7368473211791970452
+    second: Retro Sci-Fi Confirm Panel Sprite_18
+  - first:
+      213: -264081536662994434
+    second: Retro Sci-Fi Confirm Panel Sprite_19
+  - first:
+      213: -2206437446822250251
+    second: Retro Sci-Fi Confirm Panel Sprite_20
+  - first:
+      213: 3450968438365271919
+    second: Retro Sci-Fi Confirm Panel Sprite_21
+  - first:
+      213: -8251275294775418763
+    second: Retro Sci-Fi Confirm Panel Sprite_22
+  - first:
+      213: 7223436819952636414
+    second: Retro Sci-Fi Confirm Panel Sprite_23
+  - first:
+      213: -1668030994447151275
+    second: Retro Sci-Fi Confirm Panel Sprite_24
+  - first:
+      213: 1778993397698067926
+    second: Retro Sci-Fi Confirm Panel Sprite_25
+  - first:
+      213: -300201755619965178
+    second: Retro Sci-Fi Confirm Panel Sprite_26
+  - first:
+      213: 7934969057696594874
+    second: Retro Sci-Fi Confirm Panel Sprite_27
+  - first:
+      213: 4846106211057266779
+    second: Retro Sci-Fi Confirm Panel Sprite_28
+  - first:
+      213: -3402777647697469560
+    second: Retro Sci-Fi Confirm Panel Sprite_29
+  - first:
+      213: 7642763595140730249
+    second: Retro Sci-Fi Confirm Panel Sprite_30
+  - first:
+      213: -7519832912846179305
+    second: Retro Sci-Fi Confirm Panel Sprite_31
+  - first:
+      213: -7999474142621066687
+    second: Retro Sci-Fi Confirm Panel Sprite_32
+  - first:
+      213: -4029715212964843090
+    second: Retro Sci-Fi Confirm Panel Sprite_33
+  - first:
+      213: -1415980158955818873
+    second: Retro Sci-Fi Confirm Panel Sprite_34
+  - first:
+      213: -4752756236611031649
+    second: Retro Sci-Fi Confirm Panel Sprite_35
+  - first:
+      213: 3050562015283241134
+    second: Retro Sci-Fi Confirm Panel Sprite_36
+  - first:
+      213: -4590800783459014831
+    second: Retro Sci-Fi Confirm Panel Sprite_37
+  - first:
+      213: 8200117204756547011
+    second: Retro Sci-Fi Confirm Panel Sprite_38
+  - first:
+      213: -6953470249978184000
+    second: Retro Sci-Fi Confirm Panel Sprite_39
+  - first:
+      213: -6579691723280520318
+    second: Retro Sci-Fi Confirm Panel Sprite_40
+  - first:
+      213: -3933065323722675252
+    second: Retro Sci-Fi Confirm Panel Sprite_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 41
+        width: 1203
+        height: 1177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f267e18219c1d400800000000000000
+      internalID: 347279727610258163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 775
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b21c045213ffb8c0800000000000000
+      internalID: -3981196285527190861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 751
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90efff9c693236fd0800000000000000
+      internalID: -2349995450016203255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 761
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e697d26a9510d310800000000000000
+      internalID: 1427664834703890153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 537
+        width: 33
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b0f25add64aaec0800000000000000
+      internalID: -3554951038082544762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 610
+        width: 33
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c2ba0948c345ac0800000000000000
+      internalID: -3867399639943926742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 690
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c3f0ab1487bf140800000000000000
+      internalID: 4754526055309458476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 642
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17914b688e0f7090800000000000000
+      internalID: -8034687231127873761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 570
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd8e7021908ef530800000000000000
+      internalID: 3890688488898465222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 546
+        width: 78
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d783c5ffc2aa42160800000000000000
+      internalID: 6999906831080110205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 658
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c718f05360366ab00800000000000000
+      internalID: 839467258862338428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 463
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543abbfa5cac6e380800000000000000
+      internalID: -8942237059691863227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 481
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f657859d2bd2bb10800000000000000
+      internalID: 1995898573707237111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 449
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bb38e82811ac700800000000000000
+      internalID: 561280355995466583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 449
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbac592239ee607b0800000000000000
+      internalID: -5258253199200630084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_15
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 451
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323866c2a1204b870800000000000000
+      internalID: 8697579091796591395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_16
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 398
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292b6416f7d42e410800000000000000
+      internalID: 1504850434983375506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_17
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 344
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cc93bf203a08af0800000000000000
+      internalID: -396137534008472515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_18
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 345
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f682a57acedb990800000000000000
+      internalID: -7368473211791970452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_19
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 347
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef18677dd3bc55cf0800000000000000
+      internalID: -264081536662994434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_20
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 347
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f83a0315d82161e0800000000000000
+      internalID: -2206437446822250251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_21
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 337
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67b8dbb28d44ef20800000000000000
+      internalID: 3450968438365271919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_22
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 345
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57064f626d49d7d80800000000000000
+      internalID: -8251275294775418763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_23
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 326
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef111ce248dce3460800000000000000
+      internalID: 7223436819952636414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_24
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 322
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fc2ade5a6f9d8e0800000000000000
+      internalID: -1668030994447151275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_25
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 296
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddfe87d11140b810800000000000000
+      internalID: 1778993397698067926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_26
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 296
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607c253081875dbf0800000000000000
+      internalID: -300201755619965178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_27
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 288
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbb8b3115cae1e60800000000000000
+      internalID: 7934969057696594874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_28
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 288
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50f1e55ce3d04340800000000000000
+      internalID: 4846106211057266779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_29
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 302
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f5a5312c7e6c0d0800000000000000
+      internalID: -3402777647697469560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_30
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 307
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d86a62ffc801a60800000000000000
+      internalID: 7642763595140730249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_31
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 302
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714338bbecf24a790800000000000000
+      internalID: -7519832912846179305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_32
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 294
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a162b76a82cf090800000000000000
+      internalID: -7999474142621066687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_33
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 288
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea13e393d539318c0800000000000000
+      internalID: -4029715212964843090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_34
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 288
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780ff603c8d695ce0800000000000000
+      internalID: -1415980158955818873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_35
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 286
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9de6cc4261da0eb0800000000000000
+      internalID: -4752756236611031649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_36
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 290
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0e1468df5c55a20800000000000000
+      internalID: 3050562015283241134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_37
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 286
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1572753b2033a40c0800000000000000
+      internalID: -4590800783459014831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_38
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 288
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c54512d62bacc170800000000000000
+      internalID: 8200117204756547011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_39
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 248
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cebdc116af408f90800000000000000
+      internalID: -6953470249978184000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_40
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 256
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b69460d3d30b4a0800000000000000
+      internalID: -6579691723280520318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Retro Sci-Fi Confirm Panel Sprite_41
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 200
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb6a152de1fa69c0800000000000000
+      internalID: -3933065323722675252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Retro Sci-Fi Confirm Panel Sprite_0: 347279727610258163
+      Retro Sci-Fi Confirm Panel Sprite_1: -3981196285527190861
+      Retro Sci-Fi Confirm Panel Sprite_10: 839467258862338428
+      Retro Sci-Fi Confirm Panel Sprite_11: -8942237059691863227
+      Retro Sci-Fi Confirm Panel Sprite_12: 1995898573707237111
+      Retro Sci-Fi Confirm Panel Sprite_13: 561280355995466583
+      Retro Sci-Fi Confirm Panel Sprite_14: -5258253199200630084
+      Retro Sci-Fi Confirm Panel Sprite_15: 8697579091796591395
+      Retro Sci-Fi Confirm Panel Sprite_16: 1504850434983375506
+      Retro Sci-Fi Confirm Panel Sprite_17: -396137534008472515
+      Retro Sci-Fi Confirm Panel Sprite_18: -7368473211791970452
+      Retro Sci-Fi Confirm Panel Sprite_19: -264081536662994434
+      Retro Sci-Fi Confirm Panel Sprite_2: -2349995450016203255
+      Retro Sci-Fi Confirm Panel Sprite_20: -2206437446822250251
+      Retro Sci-Fi Confirm Panel Sprite_21: 3450968438365271919
+      Retro Sci-Fi Confirm Panel Sprite_22: -8251275294775418763
+      Retro Sci-Fi Confirm Panel Sprite_23: 7223436819952636414
+      Retro Sci-Fi Confirm Panel Sprite_24: -1668030994447151275
+      Retro Sci-Fi Confirm Panel Sprite_25: 1778993397698067926
+      Retro Sci-Fi Confirm Panel Sprite_26: -300201755619965178
+      Retro Sci-Fi Confirm Panel Sprite_27: 7934969057696594874
+      Retro Sci-Fi Confirm Panel Sprite_28: 4846106211057266779
+      Retro Sci-Fi Confirm Panel Sprite_29: -3402777647697469560
+      Retro Sci-Fi Confirm Panel Sprite_3: 1427664834703890153
+      Retro Sci-Fi Confirm Panel Sprite_30: 7642763595140730249
+      Retro Sci-Fi Confirm Panel Sprite_31: -7519832912846179305
+      Retro Sci-Fi Confirm Panel Sprite_32: -7999474142621066687
+      Retro Sci-Fi Confirm Panel Sprite_33: -4029715212964843090
+      Retro Sci-Fi Confirm Panel Sprite_34: -1415980158955818873
+      Retro Sci-Fi Confirm Panel Sprite_35: -4752756236611031649
+      Retro Sci-Fi Confirm Panel Sprite_36: 3050562015283241134
+      Retro Sci-Fi Confirm Panel Sprite_37: -4590800783459014831
+      Retro Sci-Fi Confirm Panel Sprite_38: 8200117204756547011
+      Retro Sci-Fi Confirm Panel Sprite_39: -6953470249978184000
+      Retro Sci-Fi Confirm Panel Sprite_4: -3554951038082544762
+      Retro Sci-Fi Confirm Panel Sprite_40: -6579691723280520318
+      Retro Sci-Fi Confirm Panel Sprite_41: -3933065323722675252
+      Retro Sci-Fi Confirm Panel Sprite_5: -3867399639943926742
+      Retro Sci-Fi Confirm Panel Sprite_6: 4754526055309458476
+      Retro Sci-Fi Confirm Panel Sprite_7: -8034687231127873761
+      Retro Sci-Fi Confirm Panel Sprite_8: 3890688488898465222
+      Retro Sci-Fi Confirm Panel Sprite_9: 6999906831080110205
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
