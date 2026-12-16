@@ -1,11 +1,13 @@
-
-
 using UnityEngine;
 
 public class PressureSwitch : MonoBehaviour
 {
     [Header("Door Settings")]
     [SerializeField] private DoorOpening securityDoor;
+
+    [Header("Crate Snap")]
+    [Tooltip("Moves the crate to the centre of the switch when it is released on it")]
+    [SerializeField] private bool snapCrateToCenter = true;
 
     private bool isPressed = false;
 
@@ -27,7 +29,24 @@ public class PressureSwitch : MonoBehaviour
         {
             isPressed = true;
 
-            Debug.Log("Interruptor ativado!");
+            // Put the crate exactly on the switch
+            // (so it also blocks the laser in Level 3 - Room 2)
+            if (snapCrateToCenter)
+            {
+                Vector2 offset =
+                    (Vector2)other.bounds.center - crateBody.position;
+
+                crateBody.position =
+                    (Vector2)transform.position - offset;
+
+                crateBody.transform.position = new Vector3(
+                    crateBody.position.x,
+                    crateBody.position.y,
+                    crateBody.transform.position.z
+                );
+            }
+
+            Debug.Log("Switch activated!");
 
             if (securityDoor != null)
             {
@@ -36,7 +55,7 @@ public class PressureSwitch : MonoBehaviour
             else
             {
                 Debug.LogWarning(
-                    "SecurityDoor não foi configurada!"
+                    "SecurityDoor is not connected!"
                 );
             }
         }
@@ -48,7 +67,7 @@ public class PressureSwitch : MonoBehaviour
         {
             isPressed = false;
 
-            Debug.Log("Caixa removida do interruptor.");
+            Debug.Log("Crate removed from the switch.");
         }
     }
 }

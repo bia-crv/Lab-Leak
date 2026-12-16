@@ -10,10 +10,10 @@ public class PlayerMovement : MonoBehaviour
     private Animator animator;
     private Vector2 movement;
 
-    // Guarda a última direção em que o Bolt olhou
+    // Stores the last direction Bolt was facing
     private Vector2 lastDirection = Vector2.down;
 
-    // Permite que o CrateInteraction consulte a direção
+    // Lets CrateInteraction read the direction
     public Vector2 LastDirection => lastDirection;
 
     private void Awake()
@@ -52,13 +52,13 @@ public class PlayerMovement : MonoBehaviour
             }
         }
 
-        // Atualiza a última direção somente quando Bolt se move
+        // Update the last direction only when Bolt moves
         if (movement != Vector2.zero)
         {
             lastDirection = movement;
         }
 
-        // Controla as animações de caminhada
+        // Controls the walking animations
         if (animator != null && animator.enabled)
         {
             animator.SetBool("IsWalkingDown", movement == Vector2.down);

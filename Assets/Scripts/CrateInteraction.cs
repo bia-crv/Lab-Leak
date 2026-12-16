@@ -77,7 +77,7 @@ public class CrateInteraction : MonoBehaviour
     {
         if (boxHoldPoint == null || playerCollider == null)
         {
-            Debug.LogError("Configure o BoxHoldPoint no Player.");
+            Debug.LogError("Set up the BoxHoldPoint on the Player.");
             return;
         }
 
@@ -128,7 +128,7 @@ public class CrateInteraction : MonoBehaviour
 
             UpdateHoldingSprite();
 
-            Debug.Log("Bolt segurou a caixa!");
+            Debug.Log("Bolt grabbed the crate!");
             return;
         }
     }
@@ -218,7 +218,7 @@ public class CrateInteraction : MonoBehaviour
             animator.enabled = true;
         }
 
-        Debug.Log("Bolt soltou a caixa!");
+        Debug.Log("Bolt released the crate!");
     }
 
     private void UpdateHoldingSprite()

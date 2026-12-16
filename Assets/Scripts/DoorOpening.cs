@@ -61,20 +61,20 @@ public class DoorOpening : MonoBehaviour
 
         transform.position = targetPosition;
 
-        // Remove a colisão da porta.
+        // Remove the door collision.
         if (doorCollider != null)
             doorCollider.enabled = false;
 
-        // Esconde a porta.
+        // Hide the door.
         if (doorSprite != null)
             doorSprite.enabled = false;
 
         isOpening = false;
         isOpen = true;
 
-        Debug.Log("Porta aberta!");
+        Debug.Log("Door opened!");
 
-        // Mostra a sequência aleatória de três cores.
+        // Show the random colour sequence (if one is connected).
         if (colorSequenceManager != null)
         {
             colorSequenceManager.ShowSequence();

@@ -1259,7 +1259,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 142756265}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1446553498}
+        m_TargetAssemblyTypeName: GameOverButtons, Assembly-CSharp
+        m_MethodName: GoToMainMenu
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &142756265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1508,10 +1520,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\n\n\nHOW TO PLAY \u2014 LEVEL 1\n\nWASD / ARROWS \u2014 Move Bolt\n\nE
-    \u2014 Hold or release the crate\nE \u2014 Change monitor colours\nF \u2014 Confirm
-    the security code\n\nOBJECTIVE\nPlace the crate on the red switch.\nMemorise
-    the 3-colour sequence.\nMatch the colours to unlock the EXIT.\n\n\n"
+  m_text: "\n\n\nHOW TO PLAY \u2014 LEVEL 2\n\nWASD / ARROWS \u2014 Move Bolt\n\nE
+    \u2014 Close a valve\n\nOBJECTIVE\nToxic gas turns on and off.\nWait for the
+    gas to stop, then move.\nClose both valves to unlock the EXIT.\nTouching the
+    gas costs 1 life.\n\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2398,7 +2410,7 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.5
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -2953,8 +2965,8 @@ ParticleSystem:
     radiusThickness: 1
     donutRadius: 0.2
     m_Position: {x: 0, y: 0, z: 0}
-    m_Rotation: {x: 0, y: 0, z: 0}
-    m_Scale: {x: 1.5, y: 0.8, z: 0.01}
+    m_Rotation: {x: 90, y: 0, z: 0}
+    m_Scale: {x: 1.2750001, y: 0.68, z: 0.01}
     placementMode: 0
     m_MeshMaterialIndex: 0
     m_MeshNormalOffset: 0
@@ -5029,7 +5041,7 @@ ParticleSystem:
     strength:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0.3
+      scalar: 0.08
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -8305,7 +8317,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Level2ExitController
   valve01: {fileID: 224578264}
   valve02: {fileID: 266767221}
-  exitBlocker: {fileID: 0}
+  exitBlocker: {fileID: 1094064715}
 --- !u!4 &769152897
 Transform:
   m_ObjectHideFlags: 0
@@ -9381,7 +9393,7 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1.5
+      scalar: 1
       minScalar: 5
       maxCurve:
         serializedVersion: 2
@@ -9936,8 +9948,8 @@ ParticleSystem:
     radiusThickness: 1
     donutRadius: 0.2
     m_Position: {x: 0, y: 0, z: 0}
-    m_Rotation: {x: 0, y: 0, z: 0}
-    m_Scale: {x: 1.5, y: 0.8, z: 0.01}
+    m_Rotation: {x: 90, y: 0, z: 0}
+    m_Scale: {x: 1.2750001, y: 0.68, z: 0.01}
     placementMode: 0
     m_MeshMaterialIndex: 0
     m_MeshNormalOffset: 0
@@ -12012,7 +12024,7 @@ ParticleSystem:
     strength:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0.3
+      scalar: 0.08
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -14278,6 +14290,84 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 6.3, y: 0.3}
   m_EdgeRadius: 0
+--- !u!1 &1094064715
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1094064717}
+  - component: {fileID: 1094064716}
+  m_Layer: 0
+  m_Name: ExitBlocker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &1094064716
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1094064715}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.5, y: 0.5}
+  m_EdgeRadius: 0
+--- !u!4 &1094064717
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1094064715}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.4, y: -0.02, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1146370801
 GameObject:
   m_ObjectHideFlags: 0
@@ -15707,13 +15797,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1730951760}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34302e7c4a8ea4be49c448fae33cc270, type: 3}
+  m_Script: {fileID: 11500000, guid: 2b2203aa2b90747f0b3ed66809db3dff, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ExitLevel01
-  confirmButton: {fileID: 1914667895}
-  nextScene: Level02
+  m_EditorClassIdentifier: Assembly-CSharp::ExitToNextRoom
+  nextScene: Level03_Room1
+  startsUnlocked: 1
 --- !u!1 &1758558553
 GameObject:
   m_ObjectHideFlags: 0
@@ -15746,6 +15836,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressureSwitch
   securityDoor: {fileID: 504316840}
+  snapCrateToCenter: 1
 --- !u!61 &1758558555
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -16173,9 +16264,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'OBJECTIVE: OPEN THE DOOR
-
-    AND UNLOCK THE EXIT'
+  m_text: 'OBJECTIVE: CLOSE BOTH VALVES TO STOP THE GAS AND REACH THE EXIT.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -16352,7 +16441,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2604607325918490772, guid: 047870d0b8f9d4ec691fa064cf01fa70, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -16424,8 +16513,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.8, y: 0.85}
-  m_EdgeRadius: 0
+  m_Size: {x: 0.6, y: 0.6}
+  m_EdgeRadius: 0.05
 --- !u!114 &1920974932
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17289,3 +17378,4 @@ SceneRoots:
   - {fileID: 72028954}
   - {fileID: 266767223}
   - {fileID: 769152897}
+  - {fileID: 1094064717}

@@ -1,9 +1,8 @@
-
-
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// Press F next to this button to check the monitor colours.
+// Works with 3 monitors (Level 1) or 4 monitors (Level 3).
 public class ConfirmCodeButton : MonoBehaviour
 {
     [Header("References")]
@@ -11,7 +10,7 @@ public class ConfirmCodeButton : MonoBehaviour
     [SerializeField] private ColorSequenceManager codeManager;
     [SerializeField] private CountdownTimer countdownTimer;
 
-    [Header("Monitors")]
+    [Header("Monitors (in the same order as the code)")]
     [SerializeField] private MonitorColorSelector[] monitors =
         new MonitorColorSelector[3];
 
@@ -27,17 +26,15 @@ public class ConfirmCodeButton : MonoBehaviour
 
     private void Update()
     {
-        if (Keyboard.current == null)
+        if (codeConfirmed || Keyboard.current == null)
             return;
 
         if (!Keyboard.current.fKey.wasPressedThisFrame)
             return;
 
-        Debug.Log("TECLA F DETECTADA!");
-
         if (player == null)
         {
-            Debug.LogWarning("Player nao esta conectado!");
+            Debug.LogWarning("Player is not connected!");
             return;
         }
 
@@ -46,16 +43,8 @@ public class ConfirmCodeButton : MonoBehaviour
             transform.position
         );
 
-        Debug.Log("Distancia do botao: " + distance);
-
-        if (codeConfirmed)
-            return;
-
         if (distance > interactionDistance)
-        {
-            Debug.Log("Bolt esta longe do botao.");
             return;
-        }
 
         CheckCode();
     }
@@ -64,48 +53,39 @@ public class ConfirmCodeButton : MonoBehaviour
     {
         if (codeManager == null)
         {
-            Debug.LogWarning(
-                "ColorSequenceManager nao conectado!"
-            );
+            Debug.LogWarning("ColorSequenceManager is not connected!");
             return;
         }
 
-        if (monitors == null || monitors.Length != 3)
+        // The code has not been shown yet
+        if (!codeManager.HasCode)
+            return;
+
+        if (monitors == null || monitors.Length != codeManager.CodeLength)
         {
             Debug.LogWarning(
-                "Os tres monitores nao foram configurados!"
+                "The number of monitors must match the code length (" +
+                codeManager.CodeLength + ")!"
             );
             return;
         }
 
         // Check each monitor in the correct order
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < monitors.Length; i++)
         {
             if (monitors[i] == null)
             {
-                Debug.LogWarning(
-                    "Monitor " + (i + 1) +
-                    " nao esta conectado!"
-                );
+                Debug.LogWarning("Monitor " + (i + 1) + " is not connected!");
                 return;
             }
 
             int selected = monitors[i].SelectedColor;
             int correct = codeManager.GetCodeColor(i);
 
-            Debug.Log(
-                "Monitor " + (i + 1) +
-                " | Selecionado: " + selected +
-                " | Correto: " + correct
-            );
-
             if (selected != correct)
             {
                 Debug.Log("INCORRECT CODE");
-
-                // Show the error message on screen
                 codeManager.ShowResult(false);
-
                 return;
             }
         }
@@ -114,26 +94,18 @@ public class ConfirmCodeButton : MonoBehaviour
         codeConfirmed = true;
 
         Debug.Log("ACCESS GRANTED!");
-
-        // Show the success message on screen
         codeManager.ShowResult(true);
 
         // Stop the countdown
         if (countdownTimer != null)
-        {
             countdownTimer.StopCountdown();
-        }
 
-        // Hide all three monitors
+        // Hide all monitors
         foreach (MonitorColorSelector monitor in monitors)
-        {
             monitor.gameObject.SetActive(false);
-        }
 
-        // Remove the invisible blocker
+        // Remove the invisible blocker (Level 1)
         if (monitorBlocker != null)
-        {
             monitorBlocker.SetActive(false);
-        }
     }
 }

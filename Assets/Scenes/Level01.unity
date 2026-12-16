@@ -4405,6 +4405,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressureSwitch
   securityDoor: {fileID: 504316840}
+  snapCrateToCenter: 1
 --- !u!61 &1758558555
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4832,9 +4833,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'OBJECTIVE: OPEN THE DOOR
-
-    AND UNLOCK THE EXIT'
+  m_text: 'OBJECTIVE: OPEN THE DOOR AND UNLOCK THE EXIT.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5010,7 +5009,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2604607325918490772, guid: 047870d0b8f9d4ec691fa064cf01fa70, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5082,8 +5081,8 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.8, y: 0.85}
-  m_EdgeRadius: 0
+  m_Size: {x: 0.6, y: 0.6}
+  m_EdgeRadius: 0.05
 --- !u!114 &1920974932
 MonoBehaviour:
   m_ObjectHideFlags: 0

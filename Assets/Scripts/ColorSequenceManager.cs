@@ -1,12 +1,11 @@
-
-
-
-
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
+// Shows a random colour code (3 squares in Level 1, 4 in Level 3),
+// then starts the countdown and shows the instructions.
+// The code length is the number of squares in "Code Squares".
 public class ColorSequenceManager : MonoBehaviour
 {
     [Header("Security Code UI")]
@@ -26,16 +25,19 @@ public class ColorSequenceManager : MonoBehaviour
     private TMP_Text instructionText;
     private Coroutine messageCoroutine;
 
-    private readonly int[] secretCode = new int[3];
+    private int[] secretCode = new int[0];
 
     private readonly Color[] availableColors =
     {
         new Color32(41, 120, 237, 255), // Blue
         new Color32(255, 48, 48, 255),  // Red
-        new Color32(41, 186, 82, 255)  // Green
+        new Color32(41, 186, 82, 255)   // Green
     };
 
     private bool sequenceStarted = false;
+
+    // Number of colours in the code (3 or 4)
+    public int CodeLength => codeSquares != null ? codeSquares.Length : 0;
 
     private void Awake()
     {
@@ -59,19 +61,17 @@ public class ColorSequenceManager : MonoBehaviour
         if (sequenceStarted)
             return;
 
-        if (securityCodePanel == null ||
-            codeSquares == null ||
-            codeSquares.Length != 3)
+        if (securityCodePanel == null || CodeLength == 0)
         {
             Debug.LogWarning("Security Code UI is missing!");
             return;
         }
 
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < CodeLength; i++)
         {
             if (codeSquares[i] == null)
             {
-                Debug.LogWarning("Code square is missing!");
+                Debug.LogWarning("Code square " + (i + 1) + " is missing!");
                 return;
             }
         }
@@ -82,27 +82,27 @@ public class ColorSequenceManager : MonoBehaviour
 
     private IEnumerator DisplaySequence()
     {
-        // Generate random code
-        for (int i = 0; i < 3; i++)
-        {
-            secretCode[i] = Random.Range(0, 3);
+        // Generate a random code
+        secretCode = new int[CodeLength];
 
-            codeSquares[i].color =
-                availableColors[secretCode[i]];
+        for (int i = 0; i < CodeLength; i++)
+        {
+            secretCode[i] = Random.Range(0, availableColors.Length);
+            codeSquares[i].color = availableColors[secretCode[i]];
         }
 
-        // Show code
+        // Show the code
         securityCodePanel.SetActive(true);
 
         yield return new WaitForSeconds(displayTime);
 
         securityCodePanel.SetActive(false);
 
-        // Start countdown
+        // Start the countdown
         if (countdownTimer != null)
             countdownTimer.StartCountdown();
 
-        // Show instructions
+        // Show the instructions
         ShowMessage(
             "SET MONITOR COLORS USING E\n" +
             "<color=#8CE5B0>PRESS F AT GREEN BUTTON TO CONFIRM</color>",
@@ -131,7 +131,9 @@ public class ColorSequenceManager : MonoBehaviour
         }
     }
 
-    private void ShowMessage(string message, float duration)
+    // Shows a short message in the instruction panel
+    // (also used by the reactor in Level 3)
+    public void ShowMessage(string message, float duration)
     {
         if (instructionPanel == null || instructionText == null)
         {
@@ -157,6 +159,8 @@ public class ColorSequenceManager : MonoBehaviour
         instructionPanel.SetActive(false);
         messageCoroutine = null;
     }
+
+    public bool HasCode => secretCode != null && secretCode.Length == CodeLength && CodeLength > 0;
 
     public int GetCodeColor(int index)
     {

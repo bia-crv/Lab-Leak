@@ -35,7 +35,7 @@ public class PlayerHealth : MonoBehaviour
         CurrentLives--;
         nextDamageTime = Time.time + invulnerabilityTime;
 
-        Debug.Log("GAS DAMAGE! LIVES: " + CurrentLives);
+        Debug.Log("DAMAGE! LIVES: " + CurrentLives);
 
         LivesChanged?.Invoke(CurrentLives);
 
